@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payslip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+      <img src="picture/logomoto-min-1-110x42.png" alt="logomoto-min-1-110x42" class="logo">
+      <h2>Payroll</h2>
+  </header>
+
+  <div class="payslip-container">
+    <h1>Payroll Invoice</h1>
+
+    <div class="info">
+      <p><strong>ID:</strong> <span id="idnum"></span></p>
+      <p><strong>NAME:</strong> <span id="fullname"></span></p>
+      <p><strong>POSITION:</strong> <span id="position"></span></p>
+    </div>
+
+    <div class="details">
+      <p><strong>RATE:</strong> <span id="rate"></span></p>
+      <p><strong>DAYS:</strong> <span id="days"></span></p>
+      <p><strong>GROSS PAY:</strong> <span id="gross"></span></p>
+    </div>
+
+    <div class="deductions">
+      <h2>DEDUCTIONS</h2>
+      <p><strong>SSS(5%):</strong> <span id="sss"></span></p>
+      <p><strong>PAG-IBIG(3%):</strong> <span id="pagibig"></span></p>
+      <p><strong>PHILHEALTH(2%):</strong> <span id="philhealth"></span></p>
+      <p><strong>TAX(5%):</strong> <span id="tax"></span></p>
+      <p><strong>TOTAL DEDUCTION:</strong> <span id="total"></span></p>
+    </div>
+
+    <div class="netpay">
+      <p><strong>NET PAY:</strong> <span id="net"></span></p>
+    </div>
+    <button class="print-btn" onclick="window.print()">Print</button>
+  </div>
+
+<div class="button-container">
+  <button class="btn" id="backBtn">Back to PayrollForm</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100dvh;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  height: 60px;
+}
+
+/* Main form container */
+.container {
+  background: white;
+  padding: 25px 35px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #004c99;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Payslip Page */
+.payslip-container {
+  width: 400px; 
+  background: white;
+  margin: 40px auto;
+  padding: 40px 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+}
+
+
+.payslip-container h1 {
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.print-btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 15px;
+  background-color: #0066cc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.print-btn:hover {
+  background-color: #004c99;
+}
+
+@media print {
+  .print-btn {
+    display: none;
+  }
+  #backBtn {
+    display: none;
+  }
+ 
+  
+  body {
+    background: white;
+    box-shadow: none;
+  }
+}
+
+
+/* Header container */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #bd1212;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.logo {
+  width: 70px;
+  height: 30px;
+}
+
+.header h2 {
+  font-size: 1.2em;
+  margin: 0;
+}
+
+/* To prevent overlap between header and content */
+body {
+  padding-top: 80px;
+}
+
+/* Back Button Styles */
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#backBtn {
+  background-color: #555;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+#backBtn:hover {
+  background-color: #333;
+}
